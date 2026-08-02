@@ -14,10 +14,10 @@
 
 <br/>
 
-```bash
+```
 $ whoami
-> 서로 다른 형식의 데이터를 안정적으로 연결하는 백엔드 개발자
-> AI를 실제 서비스 흐름에 녹여내는 구조 설계에 관심이 있음
+서로 다른 형식의 데이터를 안정적으로 연결하는 백엔드 개발자
+AI를 실제 서비스 흐름에 녹여내는 구조 설계에 관심이 있음
 ```
 
 <p>
@@ -36,7 +36,13 @@ $ whoami
 <!-- ================= ABOUT ================= -->
 <div align="center">
 
-### `Backend`  API 설계 · 인증/인가 · 비동기 처리 &nbsp; | &nbsp; `AI`  문서처리 · RAG · LLM 연동 &nbsp; | &nbsp; `Product`  기획부터 배포까지
+<div align="center">
+
+<img src="https://img.shields.io/badge/Backend-0F1B2D?style=for-the-badge" />&nbsp;API 설계 · 인증/인가 · 비동기 처리&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/AI-2C5282?style=for-the-badge" />&nbsp;문서처리 · RAG · LLM 연동&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Product-64748B?style=for-the-badge" />&nbsp;기획부터 배포까지
+
+</div>
 
 </div>
 
@@ -55,9 +61,14 @@ $ whoami
 
 ### Tech Stack
 
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,py,fastapi,openai&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,firebase,docker&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=react,vite,git,github&theme=dark" />
+<img src="https://img.shields.io/badge/BACKEND · AI-0F1B2D?style=flat-square&labelColor=0F1B2D" /><br/>
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,py,fastapi,openai" /><br/><br/>
+
+<img src="https://img.shields.io/badge/DATA · INFRA-2C5282?style=flat-square&labelColor=2C5282" /><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,firebase,docker" /><br/><br/>
+
+<img src="https://img.shields.io/badge/FRONTEND · TOOLS-64748B?style=flat-square&labelColor=64748B" /><br/>
+<img src="https://skillicons.dev/icons?i=react,vite,git,github" />
 
 </div>
 
