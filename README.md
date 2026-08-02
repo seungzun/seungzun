@@ -138,7 +138,7 @@ AI를 실제 서비스 흐름에 안정적으로 녹여내는 구조를 설계�
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Swing Space</h3>
+      <h3>SWing Space</h3>
       <p><i>동아리 공간 예약 시스템</i></p>
       <p>시간 단위 예약 생성·연장·취소·반납 기능. JWT 인증 기반 API 연동 및 예약 정책 예외 처리 구현</p>
       <img src="https://img.shields.io/badge/React-0284C7?style=flat-square&logo=react&logoColor=white" />
