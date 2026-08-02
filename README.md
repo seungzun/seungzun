@@ -1,62 +1,30 @@
-<!-- ================= HEADER ================= -->
-<div align="center">
+<!-- ================= HEADER ================= --> <div align="center">
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:1F2937,55:334155,80:475569,100:64748B&height=230&section=header&text=SeungJun&fontSize=62&fontColor=FFFFFF&stroke=0D1117&strokeWidth=1&fontAlignY=38&animation=fadeIn"
-  alt="SeungJun's GitHub"
-/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:1F2937,55:334155,80:475569,100:64748B&height=230&section=header&text=SeungJun&fontSize=62&fontColor=FFFFFF&stroke=0D1117&strokeWidth=1&fontAlignY=38&animation=fadeIn" alt="SeungJun's GitHub" />
 
-<img
-  src="https://capsule-render.vercel.app/api?type=soft&color=0:1F2937,100:475569&height=70&text=Backend%20Developer%20%C2%B7%20AI%20Pipeline%20Builder%20%C2%B7%20Reliable%20Systems&fontSize=17&fontColor=E2E8F0&fontAlignY=52&animation=fadeIn&section=header"
-  alt="tagline"
-  width="720"
-/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F2937,100:475569&height=70&text=Backend%20Developer%20%C2%B7%20AI%20Pipeline%20Builder%20%C2%B7%20Reliable%20Systems&fontSize=17&fontColor=E2E8F0&fontAlignY=52&animation=fadeIn&section=header" alt="tagline" width="720" />
 
 </div>
-
-```
 $ whoami
 서로 다른 형식의 데이터를 안정적으로 연결하는 백엔드 개발자
 AI를 실제 서비스 흐름에 안정적으로 녹여내는 구조를 설계합니다
-```
+<div align="center"> <p> <a href="mailto:seungzun01@gmail.com"> <img src="https://img.shields.io/badge/Mail-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Mail" /> </a> <a href="https://github.com/seungzun" target="_blank"> <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> </a> </p> </div>
 
-<div align="center">
-
-<p>
-  <a href="mailto:seungzun01@gmail.com">
-    <img src="https://img.shields.io/badge/Mail-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Mail" />
-  </a>
-  <a href="https://github.com/seungzun" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-</div>
-
-&nbsp;
+ 
 
 <!-- ================= ABOUT ================= -->
+About Me
 <div align="center">
 
-<div align="center">
+<img src="https://img.shields.io/badge/Backend-0F1B2D?style=for-the-badge" /> API 설계 · 인증/인가 · 비동기 처리   <img src="https://img.shields.io/badge/AI-2C5282?style=for-the-badge" /> 문서처리 · RAG · LLM 연동   <img src="https://img.shields.io/badge/Product-64748B?style=for-the-badge" /> 기획부터 배포까지
 
-<img src="https://img.shields.io/badge/Backend-0F1B2D?style=for-the-badge" />&nbsp;API 설계 · 인증/인가 · 비동기 처리&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/AI-2C5282?style=for-the-badge" />&nbsp;문서처리 · RAG · LLM 연동&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Product-64748B?style=for-the-badge" />&nbsp;기획부터 배포까지
-
-</div>
-
-</div>
-
-&nbsp;
-
-- Java·Spring 기반 REST API / 인증·인가 구조 설계
-- Python·FastAPI 기반 AI 서비스 및 VLM·LLM 파이프라인 연동
-- RabbitMQ·Redis 기반 비동기 Job/Worker 구조 설계
-- 관계형 · NoSQL 데이터베이스 도메인 모델링
-- 프론트엔드·백엔드·AI 파트 간 협업 및 인터페이스 설계
-
-&nbsp;
+</div> <br/>
+Java·Spring 기반 REST API / 인증·인가 구조 설계
+Python·FastAPI 기반 AI 서비스 및 VLM·LLM 파이프라인 연동
+RabbitMQ·Redis 기반 비동기 Job/Worker 구조 설계
+관계형 · NoSQL 데이터베이스 도메인 모델링
+프론트엔드·백엔드·AI 파트 간 협업 및 인터페이스 설계
+<br/>
 
 <!-- ================= TECH STACK ================= -->
 <div align="center">
