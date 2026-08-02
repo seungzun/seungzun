@@ -125,7 +125,7 @@ AI를 실제 서비스 흐름에 안정적으로 녹여내는 구조를 설계�
       <img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=white" />
       <img src="https://img.shields.io/badge/Spring Boot-1E293B?style=flat-square&logo=springboot&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-1E3A8A?style=flat-square&logo=postgresql&logoColor=white" /><br/>
-      <a href="https://github.com/gahyeon1022/doweb-showcase">📂 Repo</a>&nbsp;&nbsp;<a href="https://doum-page.vercel.app/">🔗 Live</a>
+      <a href="https://github.com/gahyeon1022/doweb-showcase">📂 Repo</a>&nbsp;&nbsp;<a href="https://doum-page.vercel.app/">🔗 Service</a>
     </td>
     <td width="50%" valign="top">
       <h3>SUPPLIDERS</h3>
