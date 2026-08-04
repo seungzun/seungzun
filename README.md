@@ -8,81 +8,116 @@
 
 <img
   src="https://capsule-render.vercel.app/api?type=soft&color=0:1F2937,100:475569&height=70&text=Backend%20Developer%20%C2%B7%20AI%20Pipeline%20Builder%20%C2%B7%20Reliable%20Systems&fontSize=17&fontColor=E2E8F0&fontAlignY=52&animation=fadeIn&section=header"
-  alt="tagline"
+  alt="Backend Developer · AI Pipeline Builder · Reliable Systems"
   width="720"
 />
 
 </div>
 
+<br>
+
+<!-- ================= ABOUT ================= -->
 <div align="center">
 
 <h2>About Me</h2>
 
 <p>
 백엔드를 중심으로 서비스의 구조와 데이터 흐름을 설계합니다.<br>
-API, 인증·인가, 비동기 처리, AI 기능 연동까지<br>
-실제 운영을 고려한 시스템을 구현합니다.
+API, 인증·인가, 비동기 처리와 AI 기능 연동을 경험했습니다.<br>
+기능 구현을 넘어 실제 운영과 확장을 고려한 시스템을 지향합니다.
 </p>
-
-</div>
-
-<div align="center">
 
 <p>
   <a href="mailto:seungzun01@gmail.com">
-    <img src="https://img.shields.io/badge/Mail-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Mail" />
+    <img
+      src="https://img.shields.io/badge/Mail-1F2937?style=flat-square&logo=gmail&logoColor=white"
+      alt="Mail"
+    />
   </a>
-  <a href="https://github.com/seungzun" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/seungzun">
+    <img
+      src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white"
+      alt="GitHub"
+    />
   </a>
 </p>
 
-</div>
-
-&nbsp;
-
-<!-- ================= ABOUT ================= -->
-<div align="center">
-
-<div align="center">
-
-<div align="center">
+<br>
 
 <table>
   <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Backend-0F1B2D?style=for-the-badge" />
-      <br>
-      API 설계 · 인증/인가 · 비동기 처리
+    <td align="center" width="240">
+      <img
+        src="https://img.shields.io/badge/Backend-0F1B2D?style=for-the-badge"
+        alt="Backend"
+      />
+      <br><br>
+      API 설계 · 인증/인가<br>
+      비동기 처리
     </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/AI-2C5282?style=for-the-badge" />
-      <br>
-      문서 처리 · RAG · LLM 연동
+
+    <td align="center" width="240">
+      <img
+        src="https://img.shields.io/badge/AI-2C5282?style=for-the-badge"
+        alt="AI"
+      />
+      <br><br>
+      문서 처리 · RAG<br>
+      LLM 연동
     </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Product-64748B?style=for-the-badge" />
-      <br>
-      기획부터 배포까지
+
+    <td align="center" width="240">
+      <img
+        src="https://img.shields.io/badge/Product-64748B?style=for-the-badge"
+        alt="Product"
+      />
+      <br><br>
+      요구사항 구체화<br>
+      서비스 흐름 설계
     </td>
   </tr>
 </table>
 
 </div>
 
-</div>
+<br>
+
+<!-- ================= CORE COMPETENCIES ================= -->
+<div align="center">
+
+<h2>Core Competencies</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+<h3 align="center">Backend Engineering</h3>
+
+<ul>
+  <li>Java·Spring 기반 REST API 및 인증·인가 구조 설계</li>
+  <li>RabbitMQ·Redis 기반 비동기 Job·Worker 구조 설계</li>
+  <li>관계형·NoSQL 데이터베이스 도메인 모델링</li>
+</ul>
+
+    </td>
+
+    <td width="50%" valign="top">
+
+<h3 align="center">Service Integration</h3>
+
+<ul>
+  <li>Python·FastAPI 기반 AI 서비스 연동</li>
+  <li>VLM·LLM 파이프라인 및 문서 처리 흐름 구현</li>
+  <li>프론트엔드·백엔드·AI 파트 인터페이스 설계</li>
+</ul>
+
+    </td>
+  </tr>
+</table>
 
 </div>
 
-&nbsp;
-
-- Java·Spring 기반 REST API / 인증·인가 구조 설계
-- Python·FastAPI 기반 AI 서비스 및 VLM·LLM 파이프라인 연동
-- RabbitMQ·Redis 기반 비동기 Job/Worker 구조 설계
-- 관계형 · NoSQL 데이터베이스 도메인 모델링
-- 프론트엔드·백엔드·AI 파트 간 협업 및 인터페이스 설계
-
-&nbsp;
+<br>
 
 <!-- ================= TECH STACK ================= -->
 <div align="center">
