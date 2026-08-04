@@ -58,36 +58,6 @@
 
 <br>
 
-<!-- ================= CORE COMPETENCIES ================= -->
-<div align="center">
-
-  <h2>Core Competencies</h2>
-
-  <table>
-    <tr>
-      <td width="50%" valign="top">
-        <h3 align="center">Backend Engineering</h3>
-        <ul>
-          <li>Java·Spring 기반 REST API 및 인증·인가 구조 설계</li>
-          <li>RabbitMQ·Redis 기반 비동기 Job·Worker 구조 설계</li>
-          <li>관계형·NoSQL 데이터베이스 도메인 모델링</li>
-        </ul>
-      </td>
-      <td width="50%" valign="top">
-        <h3 align="center">Service Integration</h3>
-        <ul>
-          <li>Python·FastAPI 기반 AI 서비스 연동</li>
-          <li>VLM·LLM 파이프라인 및 문서 처리 흐름 구현</li>
-          <li>프론트엔드·백엔드·AI 파트 인터페이스 설계</li>
-        </ul>
-      </td>
-    </tr>
-  </table>
-
-</div>
-
-<br>
-
 <!-- ================= TECH STACK ================= -->
 <div align="center">
 
@@ -127,7 +97,7 @@
   <h2>Featured Projects</h2>
 </div>
 
-<table>
+<table align="center" width="90%">
   <tr>
     <td width="50%" valign="top">
       <h3>LLMong</h3>
