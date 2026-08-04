@@ -40,8 +40,8 @@ AI를 실제 서비스 흐름에 안정적으로 녹여내는 구조를 설계�
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Backend-0F1B2D?style=for-the-badge" />&nbsp;API 설계 · 인증/인가 · 비동기 처리&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/AI-2C5282?style=for-the-badge" />&nbsp;문서처리 · RAG · LLM 연동&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Backend-0F1B2D?style=for-the-badge" />&nbsp;API 설계 · 인증/인가 · 비동기 처리<br>&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/AI-2C5282?style=for-the-badge" />&nbsp;문서처리 · RAG · LLM 연동<br>&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/Product-64748B?style=for-the-badge" />&nbsp;기획부터 배포까지
 
 </div>
