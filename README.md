@@ -14,11 +14,9 @@
 
 </div>
 
-```
 $ whoami
 서로 다른 형식의 데이터를 안정적으로 연결하는 백엔드 개발자
 AI를 실제 서비스 흐름에 안정적으로 녹여내는 구조를 설계합니다
-```
 
 <div align="center">
 
@@ -42,23 +40,25 @@ AI를 실제 서비스 흐름에 안정적으로 녹여내는 구조를 설계�
 
 <div align="center">
 
-<p>
-  <img src="https://img.shields.io/badge/Backend-0F1B2D?style=for-the-badge" />
-  <br>
-  API 설계 · 인증/인가 · 비동기 처리
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/AI-2C5282?style=for-the-badge" />
-  <br>
-  문서 처리 · RAG · LLM 연동
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Product-64748B?style=for-the-badge" />
-  <br>
-  기획부터 배포까지
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Backend-0F1B2D?style=for-the-badge" />
+      <br>
+      API 설계 · 인증/인가 · 비동기 처리
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/AI-2C5282?style=for-the-badge" />
+      <br>
+      문서 처리 · RAG · LLM 연동
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Product-64748B?style=for-the-badge" />
+      <br>
+      기획부터 배포까지
+    </td>
+  </tr>
+</table>
 
 </div>
 
