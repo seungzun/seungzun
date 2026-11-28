@@ -111,7 +111,7 @@
 </p>
 
 <p>
-  <b>Back-End</b><br>
+  <b>Backend</b><br>
   <img src="https://img.shields.io/badge/Spring%20Boot-1E293B?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
   <img src="https://img.shields.io/badge/FastAPI-1E293B?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/Node.js-1E293B?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
