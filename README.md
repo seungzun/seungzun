@@ -39,18 +39,18 @@
 <table align="center" width="90%">
   <tr>
     <td width="40%">국민대학교</td>
-    <td width="90%">소프트웨어학부</td>
-    <td>2023.03 – </td>
+    <td width="110%">소프트웨어융합대학</td>
+    <td>2023.03 – 현재</td>
   </tr>
   <tr>
     <td>CONCAT</td>
     <td>Backend &amp; AI</td>
-    <td>2026.09 – </td>
+    <td>2026.09 – 현재</td>
   </tr>
   <tr>
     <td>SW 교육봉사 동아리 DO,UM</td>
     <td>부원 · 회장 (2025)</td>
-    <td>2023 – </td>
+    <td>2023 – 2026</td>
   </tr>
 </table>
 
