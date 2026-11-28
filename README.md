@@ -136,8 +136,8 @@
     <td>
       <img src="https://img.shields.io/badge/PostgreSQL-1E293B?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
       <img src="https://img.shields.io/badge/MongoDB-1E293B?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
-      <img src="https://img.shields.io/badge/Redis-1E293B?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis">
       <img src="https://img.shields.io/badge/ChromaDB-1E293B?style=for-the-badge" alt="ChromaDB">
+      <img src="https://img.shields.io/badge/Redis-1E293B?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis">
     </td>
   </tr>
   <tr>
