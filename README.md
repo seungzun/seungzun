@@ -43,14 +43,14 @@
     <td nowrap>2023.03&nbsp;–</td>
   </tr>
   <tr>
-    <td>CONCAT</td>
-    <td>Backend &amp; AI</td>
-    <td nowrap>2026.09&nbsp;–</td>
-  </tr>
-  <tr>
     <td>SW 교육봉사 동아리 DO,UM</td>
     <td>부원 · 회장 (2025)</td>
     <td nowrap>2023&nbsp;–</td>
+  </tr>
+  <tr>
+    <td>CONCAT</td>
+    <td>Backend &amp; AI</td>
+    <td nowrap>2026.09&nbsp;–</td>
   </tr>
 </table>
 
