@@ -3,7 +3,7 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,25:1F2937,55:334155,80:475569,100:64748B&amp;height=230&amp;section=header&amp;text=SeungJun&amp;fontSize=62&amp;fontColor=FFFFFF&amp;stroke=0D1117&amp;strokeWidth=1&amp;fontAlignY=38&amp;animation=fadeIn" alt="SeungJun's GitHub">
 
-  <img src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:1F2937,100:475569&amp;height=70&amp;text=Backend%20Developer%20%C2%B7%20AI%20Pipeline%20Builder%20%C2%B7%20Reliable%20Systems&amp;fontSize=17&amp;fontColor=E2E8F0&amp;fontAlignY=52&amp;animation=fadeIn&amp;section=header" alt="Backend Developer · AI Pipeline Builder · Reliable Systems" width="720">
+  <img src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:1F2937,100:475569&amp;height=70&amp;text=Backend%20%26amp%3B%20AI%20Engineer&amp;fontSize=17&amp;fontColor=E2E8F0&amp;fontAlignY=52&amp;animation=fadeIn&amp;section=header" alt="Backend &amp; AI Engineer" width="720">
 
 </div>
 
@@ -15,46 +15,84 @@
   <h2>About Me</h2>
 
   <p>
-    백엔드를 중심으로 서비스의 구조와 데이터 흐름을 설계합니다.<br>
-    API, 인증·인가, 비동기 처리와 AI 기능 연동을 경험했습니다.<br>
-    기능 구현을 넘어 실제 운영과 확장을 고려한 시스템을 지향합니다.
-  </p>
-
-  <p>
     <a href="mailto:seungzun01@gmail.com">
       <img src="https://img.shields.io/badge/Mail-1F2937?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Mail">
     </a>
     <a href="https://github.com/seungzun">
       <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub">
     </a>
+    <!-- TODO: LinkedIn 주소 정해지면 href 교체 -->
+    <a href="#">
+      <img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square" alt="LinkedIn">
+    </a>
   </p>
 
-  <br>
-
-  <table>
-    <tr>
-      <td align="center" width="240">
-        <img src="https://img.shields.io/badge/Backend-0F1B2D?style=for-the-badge" alt="Backend">
-        <br><br>
-        API 설계 · 인증/인가<br>
-        비동기 처리
-      </td>
-      <td align="center" width="240">
-        <img src="https://img.shields.io/badge/AI-2C5282?style=for-the-badge" alt="AI">
-        <br><br>
-        문서 처리 · RAG<br>
-        LLM 연동
-      </td>
-      <td align="center" width="240">
-        <img src="https://img.shields.io/badge/Product-64748B?style=for-the-badge" alt="Product">
-        <br><br>
-        요구사항 구체화<br>
-        서비스 흐름 설계
-      </td>
-    </tr>
-  </table>
-
 </div>
+
+<br>
+
+<!-- ================= EDUCATION & EXPERIENCE ================= -->
+<div align="center">
+  <h2>Education &amp; Experience</h2>
+</div>
+
+<table align="center" width="90%">
+  <tr>
+    <td width="40%">국민대학교</td>
+    <td width="90%">소프트웨어학부</td>
+    <td>2023.03 – </td>
+  </tr>
+  <tr>
+    <td>CONCAT</td>
+    <td>Backend &amp; AI</td>
+    <td>2026.09 – </td>
+  </tr>
+  <tr>
+    <td>SW 교육봉사 동아리 DO,UM</td>
+    <td>부원 · 회장 (2025)</td>
+    <td>2023 – </td>
+  </tr>
+</table>
+
+<br>
+
+<!-- ================= AWARDS ================= -->
+<div align="center">
+  <h2>Awards</h2>
+</div>
+
+<table align="center" width="90%">
+  <tr>
+    <td width="70%">국민대 2026 캡스톤디자인 AI/ML 부문 우수상 · 통합 인기상</td>
+    <td>2026</td>
+  </tr>
+  <tr>
+    <td>한국통신학회 학술대회 발표논문 2편 (공동저자)</td>
+    <td>2026</td>
+  </tr>
+</table>
+
+<br>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<div align="center">
+  <h2>Certifications</h2>
+</div>
+
+<table align="center" width="90%">
+  <tr>
+    <td width="70%">정보처리기사</td>
+    <td>2026.09.11</td>
+  </tr>
+  <tr>
+    <td>OPIc IH (Intermediate High)</td>
+    <td>2026.08.23</td>
+  </tr>
+  <tr>
+    <td>SQL Developer (SQLD)</td>
+    <td>2025.04.04</td>
+  </tr>
+</table>
 
 <br>
 
@@ -63,30 +101,74 @@
 
   <h2>Tech Stack</h2>
 
-  <h3>Backend &amp; AI</h3>
+  <h3>Languages</h3>
 
-  <img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Spring%20Boot-1E293B?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Node.js-334155?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Python-1D4ED8?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-0EA5E9?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/OpenAI-475569?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="OpenAI">
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Java-1E293B?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-334155?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/SQL-475569?style=for-the-badge" alt="SQL">
 
-  <h3>Data &amp; Infra</h3>
+  <h3>AI / LLM</h3>
 
-  <img src="https://img.shields.io/badge/PostgreSQL-1E3A8A?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MongoDB-334155?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/SQLite-64748B?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/Firebase-1E293B?style=for-the-badge&amp;logo=firebase&amp;logoColor=white" alt="Firebase">
-  <img src="https://img.shields.io/badge/Docker-0369A1?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/LangChain-1D4ED8?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/OpenAI%20API-0369A1?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="OpenAI API">
+  <img src="https://img.shields.io/badge/Gemini%20API-0284C7?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API">
 
-  <h3>Frontend &amp; Tools</h3>
+  <h3>ML / Data</h3>
 
-  <img src="https://img.shields.io/badge/React-0284C7?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React">
-  <img src="https://img.shields.io/badge/Vite-475569?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite">
-  <img src="https://img.shields.io/badge/Git-1E293B?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/scikit--learn-1E293B?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/XGBoost-334155?style=for-the-badge" alt="XGBoost">
+  <img src="https://img.shields.io/badge/LightGBM-475569?style=for-the-badge" alt="LightGBM">
+  <img src="https://img.shields.io/badge/SHAP-1D4ED8?style=for-the-badge" alt="SHAP">
+  <img src="https://img.shields.io/badge/pandas-0369A1?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/NumPy-0284C7?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy">
+
+  <h3>Back-End</h3>
+
+  <img src="https://img.shields.io/badge/FastAPI-1E3A8A?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Spring%20Boot-64748B?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring%20Security-0EA5E9?style=for-the-badge&amp;logo=springsecurity&amp;logoColor=white" alt="Spring Security">
+  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Swagger-334155?style=for-the-badge&amp;logo=swagger&amp;logoColor=white" alt="Swagger">
+  <img src="https://img.shields.io/badge/SQLAlchemy-475569?style=for-the-badge&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy">
+  <img src="https://img.shields.io/badge/pytest-1D4ED8?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="pytest">
+
+  <h3>Database</h3>
+
+  <img src="https://img.shields.io/badge/PostgreSQL-0369A1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MongoDB-0284C7?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/SQLite-1E3A8A?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Supabase-64748B?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/Firebase-0EA5E9?style=for-the-badge&amp;logo=firebase&amp;logoColor=white" alt="Firebase">
+  <img src="https://img.shields.io/badge/ChromaDB-0D1117?style=for-the-badge" alt="ChromaDB">
+  <img src="https://img.shields.io/badge/FAISS-1E293B?style=for-the-badge" alt="FAISS">
+
+  <h3>Infra / Middleware</h3>
+
+  <img src="https://img.shields.io/badge/Docker-475569?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Docker%20Compose-1D4ED8?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker Compose">
+  <img src="https://img.shields.io/badge/RabbitMQ-0369A1?style=for-the-badge&amp;logo=rabbitmq&amp;logoColor=white" alt="RabbitMQ">
+  <img src="https://img.shields.io/badge/Redis-0284C7?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-1E3A8A?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
+
+  <h3>Front-End</h3>
+
+  <img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-64748B?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/Vite-0EA5E9?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/HTML-0D1117?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-1E293B?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-334155?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Recharts-475569?style=for-the-badge" alt="Recharts">
+  <img src="https://img.shields.io/badge/Streamlit-1D4ED8?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit">
+
+  <h3>Tools</h3>
+
+  <img src="https://img.shields.io/badge/Git-0369A1?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-0284C7?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Claude%20Code-1E3A8A?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Notion-0EA5E9?style=for-the-badge&amp;logo=notion&amp;logoColor=white" alt="Notion">
+  <img src="https://img.shields.io/badge/Slack-0D1117?style=for-the-badge" alt="Slack">
 
 </div>
 
@@ -185,17 +267,3 @@
     </td>
   </tr>
 </table>
-
-<br>
-
-<!-- ================= EXPERIENCE ================= -->
-<div align="center">
-
-  <h2>Experience</h2>
-
-  <p>
-    국민대학교 소프트웨어융합대학 · 2026 캡스톤디자인 AI/ML 부문 우수상 · 통합 인기상<br>
-    한국통신학회 학술대회 발표논문 2편 공동저자
-  </p>
-
-</div>
