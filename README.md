@@ -43,14 +43,14 @@
     <td nowrap>2023.03&nbsp;–</td>
   </tr>
   <tr>
-    <td>SW 교육봉사 동아리 DO,UM</td>
-    <td>부원 · 회장 (2025)</td>
-    <td nowrap>2023.03&nbsp;–</td>
-  </tr>
-  <tr>
     <td>CONCAT</td>
     <td>Backend &amp; AI</td>
     <td nowrap>2026.09&nbsp;–</td>
+  </tr>
+  <tr>
+    <td>SW 교육봉사 동아리 DO,UM</td>
+    <td>부원 · 회장 (2025)</td>
+    <td nowrap>2023&nbsp;–</td>
   </tr>
 </table>
 
@@ -101,47 +101,61 @@
   <h2>Tech Stack</h2>
 </div>
 
-<p>
-  <b>Languages</b><br>
-  <img src="https://img.shields.io/badge/Python-1E293B?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Java-1E293B?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/C%2B%2B-1E293B?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/SQL-1E293B?style=for-the-badge" alt="SQL">
-</p>
-
-<p>
-  <b>Backend</b><br>
-  <img src="https://img.shields.io/badge/Spring%20Boot-1E293B?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/FastAPI-1E293B?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Node.js-1E293B?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
-</p>
-
-<p>
-  <b>AI / Data</b><br>
-  <img src="https://img.shields.io/badge/LangChain-1E293B?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/OpenAI-1E293B?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="OpenAI">
-  <img src="https://img.shields.io/badge/ChromaDB-1E293B?style=for-the-badge" alt="ChromaDB">
-  <img src="https://img.shields.io/badge/scikit--learn-1E293B?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/XGBoost-1E293B?style=for-the-badge" alt="XGBoost">
-  <img src="https://img.shields.io/badge/pandas-1E293B?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="pandas">
-</p>
-
-<p>
-  <b>DB / Infra</b><br>
-  <img src="https://img.shields.io/badge/PostgreSQL-1E293B?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MongoDB-1E293B?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Redis-1E293B?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/RabbitMQ-1E293B?style=for-the-badge&amp;logo=rabbitmq&amp;logoColor=white" alt="RabbitMQ">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-1E293B?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
-</p>
-
-<p>
-  <b>Web</b><br>
-  <img src="https://img.shields.io/badge/Next.js-1E293B?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/React-1E293B?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React">
-</p>
+<table align="center">
+  <tr>
+    <td nowrap><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-1E293B?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Java-1E293B?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
+      <img src="https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript">
+      <img src="https://img.shields.io/badge/C%2B%2B-1E293B?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++">
+      <img src="https://img.shields.io/badge/SQL-1E293B?style=for-the-badge" alt="SQL">
+    </td>
+  </tr>
+  <tr>
+    <td nowrap><b>Back-End</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Spring%20Boot-1E293B?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
+      <img src="https://img.shields.io/badge/FastAPI-1E293B?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
+      <img src="https://img.shields.io/badge/Node.js-1E293B?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+    </td>
+  </tr>
+  <tr>
+    <td nowrap><b>AI / Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LangChain-1E293B?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain">
+      <img src="https://img.shields.io/badge/OpenAI-1E293B?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="OpenAI">
+      <img src="https://img.shields.io/badge/Ollama-1E293B?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama">
+      <img src="https://img.shields.io/badge/scikit--learn-1E293B?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn">
+      <img src="https://img.shields.io/badge/XGBoost-1E293B?style=for-the-badge" alt="XGBoost">
+      <img src="https://img.shields.io/badge/LightGBM-1E293B?style=for-the-badge" alt="LightGBM">
+    </td>
+  </tr>
+  <tr>
+    <td nowrap><b>Database</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-1E293B?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/MongoDB-1E293B?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
+      <img src="https://img.shields.io/badge/Redis-1E293B?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis">
+      <img src="https://img.shields.io/badge/ChromaDB-1E293B?style=for-the-badge" alt="ChromaDB">
+    </td>
+  </tr>
+  <tr>
+    <td nowrap><b>Infra</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
+      <img src="https://img.shields.io/badge/RabbitMQ-1E293B?style=for-the-badge&amp;logo=rabbitmq&amp;logoColor=white" alt="RabbitMQ">
+      <img src="https://img.shields.io/badge/GitHub%20Actions-1E293B?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
+    </td>
+  </tr>
+  <tr>
+    <td nowrap><b>Web</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Next.js-1E293B?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
+      <img src="https://img.shields.io/badge/React-1E293B?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React">
+    </td>
+  </tr>
+</table>
 
 <br>
 
