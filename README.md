@@ -36,21 +36,21 @@
   <h2>Education &amp; Experience</h2>
 </div>
 
-<table align="center" width="90%">
+<table align="center">
   <tr>
-    <td width="40%">국민대학교</td>
-    <td width="110%">소프트웨어융합대학</td>
-    <td>2023.03 – 현재</td>
+    <td>국민대학교</td>
+    <td>소프트웨어학부</td>
+    <td nowrap>2023.03&nbsp;–</td>
   </tr>
   <tr>
     <td>CONCAT</td>
     <td>Backend &amp; AI</td>
-    <td>2026.09 – 현재</td>
+    <td nowrap>2026.09&nbsp;–</td>
   </tr>
   <tr>
     <td>SW 교육봉사 동아리 DO,UM</td>
     <td>부원 · 회장 (2025)</td>
-    <td>2023 – 2026</td>
+    <td nowrap>2023&nbsp;–</td>
   </tr>
 </table>
 
@@ -61,9 +61,9 @@
   <h2>Awards</h2>
 </div>
 
-<table align="center" width="90%">
+<table align="center">
   <tr>
-    <td width="70%">국민대 2026 캡스톤디자인 AI/ML 부문 우수상 · 통합 인기상</td>
+    <td>국민대 2026 캡스톤디자인 AI/ML 부문 우수상 · 통합 인기상</td>
     <td>2026</td>
   </tr>
   <tr>
@@ -79,9 +79,9 @@
   <h2>Certifications</h2>
 </div>
 
-<table align="center" width="90%">
+<table align="center">
   <tr>
-    <td width="70%">정보처리기사</td>
+    <td>정보처리기사</td>
     <td>2026.09.11</td>
   </tr>
   <tr>
