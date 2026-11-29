@@ -3,7 +3,7 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,25:1F2937,55:334155,80:475569,100:64748B&amp;height=230&amp;section=header&amp;text=SeungJun&amp;fontSize=62&amp;fontColor=FFFFFF&amp;stroke=0D1117&amp;strokeWidth=1&amp;fontAlignY=38&amp;animation=fadeIn" alt="SeungJun's GitHub">
 
-  <img src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:1F2937,100:475569&amp;height=70&amp;text=Backend%20%26amp%3B%20AI%20Engineer&amp;fontSize=17&amp;fontColor=E2E8F0&amp;fontAlignY=52&amp;animation=fadeIn&amp;section=header" alt="Backend &amp; AI Engineer" width="720">
+  <img src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:1F2937,100:475569&amp;height=70&amp;text=Backend%20%26amp%3B%20AI%20Engineer&amp;fontSize=17&amp;fontColor=E2E8F0&amp;fontAlignY=52&amp;animation=fadeIn&amp;section=header" alt="Backend &amp; AI Engineer(Intern)" width="720">
 
 </div>
 
