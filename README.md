@@ -21,8 +21,7 @@
     <a href="https://github.com/seungzun">
       <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub">
     </a>
-    <!-- TODO: LinkedIn 주소 정해지면 href 교체 -->
-    <a href="#">
+    <a href="https://www.linkedin.com/in/seungzunha">
       <img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square" alt="LinkedIn">
     </a>
   </p>
