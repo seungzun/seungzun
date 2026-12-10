@@ -208,7 +208,7 @@
       <br><br>
       <a href="https://github.com/gahyeon1022/doweb-showcase">📂 Repo</a>
       &nbsp;&nbsp;
-      <a href="https://doum-page.vercel.app/">🔗 Service</a>
+      <a href="https://kmu-doum.vercel.app/">🔗 Service</a>
     </td>
     <td width="50%" valign="top">
       <h3>SUPPLIDERS</h3>
